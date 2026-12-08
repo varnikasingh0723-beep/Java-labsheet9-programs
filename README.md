@@ -1,2 +1,3 @@
-# Java-labsheet9-programs
-BCA Lab Sheet 9 – Practical Assignment
+Java Lab Sheet 9
+
+This folder contains Java practical programs for Lab Sheet 9.
